@@ -1,0 +1,2 @@
+# Analysis-of-global-super-store-DA-using-python-liberary
+This project focuses on performing end-to-end data analysis on the Global Superstore Dataset using Python. The dataset represents a fictional global retail company and contains detailed information about orders, customers, products, sales, profit, and shipping across different reg  Using Python libraries like Pandas, NumPy, Matplotlib, and Seaborn.
